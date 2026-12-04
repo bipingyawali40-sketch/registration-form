@@ -1,91 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <title>Portfolio website</title>
     <link rel="stylesheet" href="index.css">
-    <title> Registration Form</title>
 </head>
+
 <body>
-    <form class="form-card">
-        <h1>Registration Form</h1>
-        <p class="sub">Fill in your details below:</p>
-        <!-- full name field -->
-        <div class="field">
-            <label class="title">Full Name 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="text" id="Full name" placeholder="Enter your full name" required> 
-        </div>
-        <!-- password field -->
-        <div class="field">
-            <label class="title">Password 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="password" id="password" placeholder="Enter your password" required>
-        </div>
-        <!-- address field -->
-        <div class="field">
-            <label class="title">Address 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="text" id="address" placeholder="Enter your address" required>
-        </div>
-        <!-- district field -->
-        <div class="field">
-            <label class="title">District 
-                <span class="text-danger">*</span>
-            </label>
-            <select id="district" required>
-                <option value="" disabled selected>Select your district</option>
-                <option value="rupandehi">Rupandehi</option>
-                <option value="kathmandu">Kathmandu</option>
-                <option value="bagmati">Bagmati</option>
-            </select>
-        </div>
-        <!--dob field -->
-        <div class="field">
-            <label class="title">Date of Birth 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="date" id="dob" placeholder="MM/DD/YYYY" required>
-        </div>
-        <!-- gender field -->
-         <fieldset>
-            <span class="legend">Gender<span class="text-danger">*</span></span>
-            <div class="options">
-                <label class="option">
-                <input type="radio" name="gender" value="male"/><span>Male</span>
-                </label>
-                <label class="option">
-                <input type="radio" name="gender" value="female"/><span>Female</span>
-                </label>
-                </div>
-            </fieldset>
-                <!-- hobbies field -->
-        <fieldset>
-            <span class="legend">Hobbies<span class="text-danger">*</span></span>
-            <div class="options">
-                <label class="option">
-                    <input type="checkbox" name="Sports" value="cricket"/><span>Cricket</span>
-                </label>
-                <label class="option">
-                    <input type="checkbox" name="Sports" value="table_tennis"/><span>Table Tennis</span>
-                </label>
-                <label class="option">
-                    <input type="checkbox" name="Sports" value="chess"/><span>Chess</span>
-                </label>
+    <!-- Header-Section -->
+    <header>
+        <nav class="container">
+            <a href="" class="logo">Bipin<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Skills</a></li>
+                <li><a href="">Experience</a></li>
+                <li><a href=""> Projects</a></li>
+            </ul>
+            <a href="" class="nav-contacts"> Let's Talk ↗</a>
+        </nav>
+    </header>
+    <!-- Main section -->
+    <section class="hero container" id="home">
+        <div class="hero-content">
+            <span class="availability">
+                ⬤ Available for Opportunities
+            </span>
+            <p class="section-label"> Full Stack Software Developer</p>
+            <h1>
+                Building digital
+                <span>Experience</span>
+                that matter.
+            </h1>
+            <p class="hero-description">
+                I'm Bipin , a full-stack developer passionate about
+                building scalable application,solving complex problem
+                and turning ideas into reliable software solutions.
+            </p>
+            <div class="hero-button">
+                <a href="" class="btn btn-dark">Explore my work ↗</a>
+                <a href="" class="btn btn-outline"> Get in Touch </a>
             </div>
-             </fieldset>
-            <!-- message field -->
-             <div class="field">
-                <label class="title">Message</label>
-                <textarea id="message" placeholder="Write your message here:"></textarea>
-             </div>
-<!-- Buttons field -->
- <div class="Buttons">
-    <button type="reset"> Reset </button>
-    <button type="submit"> Submit</button>
-       
-    </form>
+        </div>
+        <div class="hero-image">
+            <img src="./assets/Bipin_edited.jpg" alt="Profile-picture">
+        </div>
+    </section>
+    <!--Intro Marquee Information -->
+    <marquee class="intro-strip">
+        <div class="container intro-inner">
+            <p> <strong>3+ years</strong> Experience</p>
+            <p> <strong>Java</strong> Spring Boot</p>
+            <p> <strong>Angular</strong> Development</p>
+            <p> <strong>Data Science</strong> RAG</p>
+        </div>
+    </marquee>
+    <!-- About Me Section -->
+    <section class="container" id="about">
+        <div class="about">
+            <!-- About left-section -->
+            <div>
+                <p class="section-label">
+                    01 / ABOUT ME
+                </p>
+                <h2> Technology is my craft.
+                    problem-solving is my passion.
+                </h2>
+            </div>
+            <!-- About right-section -->
+            <div class="about-text">
+                <p>I am a Full Stack software Developer with over three years of professional experience in designing
+                    and developing enterprise-level applications.</p>
+                </p>
+                <p> My primary expertise lies in Java, spring Boot ,Angular and relational databases, i have worked on
+                    financial applications, government transportation systems and enterprise management platforms. </p>
+                <p> Beyond development , I enjoy leading teams , understanding bussiness requirements, mentoring
+                    aspiring developers and sharing my knowledge through teaching.</p>
+
+                <div class="about-details">
+                    <div class="detail">
+                        <small>Name:</small>
+                        <strong> Bipin Gnawali</strong>
+                    </div>
+                    <div class="detail">
+                        <small>Profession</small>
+                        <strong> Full-Stack Developer</strong>
+                    </div>
+                    <div class="detail">
+                        <small>Location:</small>
+                        <strong>Nepal</strong>
+                    </div>
+                    <div class="detail">
+                        <small>Specialization:</small>
+                        <strong> Software Engineering</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Expertise Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <p class="expertise-section-label"> 02 / Expertise</p>
+            <h2 class="expertise-section-title">
+                Technologies I work with.
+            </h2>
+            <div class="Skills-grid">
+                <div class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3> Fronted Developer</h3>
+                    <p>
+                        HTML,CSS,Javascript,Angular,Responsive Web Design.
+                    </p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3> Backend Developer</h3>
+                    <p>
+                        Javascript, SpringBoot,Spring security,RESET APIs,Hibernate,JPA</p>
+
+                </div>
+                <div class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3> Database Management</h3>
+                    <p>
+                        MySQL,postgreSQL,mongoDB,Database Design
+                    </p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3> Software Developer</h3>
+                    <p>
+                        System Design,OOP,Data Structure,Design pattern,Git
+                    </p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-number">05</span>
+                    <h3> Cloud & Deployment</h3>
+                    <p>
+                        AWS,Linux,Docker,Application Deployment
+                    </p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-number">06</span>
+                    <h3> AI & Machine Learning</h3>
+                    <p>
+                        Matchine Learning Integration,Data Analysis,Data Visualization,Data Science.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--    Professional Expereince Section -->
+    <section class="section container" id="experience">
+        <p class="section-label">03 / Career</p>
+        <h2 class="section-title"> Professional Experience</h2>
+        <div class="experience-list">
+            <div class="experience-item">
+                <div class="experience-date">
+                    Nov 2023 - Present
+                </div>
+                <div>
+                    <h3> Lecturer- Computer Science</h3>
+                    <h4>Nepathya College</h4>
+                    <p>
+                        Teaching Java Programming and Data structures & Algorithm,Conducting practical
+                        sessions,evaluating student's projects, and mentoringaspiring developers.
+                    </p>
+                </div>
+            </div>
+            <div class="experience-item">
+                <div class="experience-date">
+                    Professional Experience
+                </div>
+                <div>
+                    <h3>Full-Stack Developer / Technical Lead</h3>
+                    <h4>Nepsky Technologies</h4>
+                    <p>
+                        Working on an enterprise financial application and management System. My role involves gathering
+                        project requirements,Co-ordinating with the development team,managing client communication and
+                        overseeing deployment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
 
 </body>
+
 </html>
